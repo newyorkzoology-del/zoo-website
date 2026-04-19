@@ -1,0 +1,6 @@
+.env
+node_modules/
+.DS_Store
+*.zip
+.~lock.*
+assets/Digits Draft Dodger/

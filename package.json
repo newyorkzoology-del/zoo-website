@@ -1,0 +1,12 @@
+{
+  "name": "zoo-website",
+  "version": "1.0.0",
+  "description": "ZOO Creative Solutions website",
+  "scripts": {
+    "update": "node update-manifest.js"
+  },
+  "dependencies": {
+    "cloudinary": "^1.41.3",
+    "dotenv": "^16.0.0"
+  }
+}

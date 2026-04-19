@@ -1,0 +1,23 @@
+{
+  "hero-1":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477744/hero-1_pq2h6k.jpg",
+  "hero-2":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479138/hero-2_momc2y.jpg",
+  "hero-3":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479140/hero-3_xihut3.jpg",
+  "hero-4":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479142/hero-4_wwkdmt.jpg",
+  "hero-5":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479138/hero-5_zftpzy.jpg",
+  "hero-6":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479141/hero-6_zu8ldf.jpg",
+  "hero-7":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479144/hero-7_lxlmxp.jpg",
+  "hero-8":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479135/hero-8_nx9jy6.jpg",
+  "hero-9":   "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479136/hero-9_cob68u.jpg",
+  "hero-10":  "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772479137/hero-10_zd3lkm.jpg",
+  "world-1":  "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772478368/world-1_xjgznk.jpg",
+  "world-2":  "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477256/world-2_jd2d9i.jpg",
+  "detail-1": "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477256/detail-1_mpaa41.jpg",
+  "detail-2": "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477256/detail-2_vrymec.jpg",
+  "detail-3": "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477373/detail-3_yiwnvx.jpg",
+  "video-1":  "https://res.cloudinary.com/dulrpvdtg/video/upload/reel1_smfkdu.mp4",
+  "video-2":  "https://res.cloudinary.com/dulrpvdtg/video/upload/reel2_uklmmu.mp4",
+  "video-3":  "https://res.cloudinary.com/dulrpvdtg/video/upload/reel3_bnywfu.mp4",
+  "video-4":  "https://res.cloudinary.com/dulrpvdtg/video/upload/teaser_jfzfpe.mp4",
+  "bts-1":    "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477256/bts-1_nggugd.jpg",
+  "bts-2":    "https://res.cloudinary.com/dulrpvdtg/image/upload/v1772477256/bts-2_xxingd.jpg"
+}
